@@ -1,0 +1,25 @@
+## 2017/7/20 미팅 요약
+HISAT-genotyping 에 대한 설명 (김대환) 다음의 gene variants a,b,c가 있다고 하자. 
+---a--------b-------c-----
+a 와 c에 대해 이미 알고 이쓴 경우, b만을 새로운 variants로 정의하고 싶을 때,
+HISAT2의 Graphical Index의 특성을 이용 다른 방법에 비해 Mapping 성능저하가 없다.
+서구인과 동양인의 Genotyping (HLA)에 관하여, HlA haplotype block단위로 처리하는 것에 대해 (김태형).
+Exome-based로 HLA genotyping을 하는 것에 대한 내용 (김상태).
+OptiType 이 Exome에서의 성능 언급.
+Methylation Bisulfide assay에 대해 human genome 에 대한 적용 (박봉수). 
+Proteome-Transcriptome Isoform mapper로서의 기능에 대해 질문 (김현민).
+전문가로서 조언을 해주심 (김상태).
+FDA-competetion 에 대한 제안 .. (끊어져서 잘 못들음) (금창원).
+자료 공유와, 구현을 위한 Cloud 시스템과 같은 것에 대한 제안 (김현민).
+Ethnic population을 고려한 Graph Assembly 의 필요성 (김지혜). 
+
+// 놓친 부분 넣을 부분에 대하 보충 필요.
+
+
+## 정리자의 의견
+HISAT2개발자인 김대환님의 친절한 설명과 장점에 대한 소개.
+무수히 많은 활용방안에 대한 각 전문가들의 관심과 가능한 이슈 그리고 최근 정보에대해 좋은 의견을 공유.
+Hangout의 끊김문제가 있었으나 무난한 토론이었으며 그림을 통한 소통은 아주 좋았습니다.
+문제는, 무엇을 중점으로 할 것인가와 누가 할 것인가에 대한 논의가 필요.
+
+
