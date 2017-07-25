@@ -1,3 +1,6 @@
+## HISAT2 공부 자료
+* http://ccb.jhu.edu/hisat-genotype/index.php/Main_Page
+
 ## 2017/7/20 미팅 요약
 * HISAT-genotyping 에 대한 설명 (김대환) 다음의 gene variants a,b,c가 있다고 하자. 
 * ---a--------b-------c-----
