@@ -13,7 +13,7 @@
 * [Expectation-Maximization algorithm 1](https://github.com/GenoTypingStudy/Meetings/blob/master/papers/EM_algorithm-1.pdf), [Expectation-Maximization algorithm 2](https://github.com/GenoTypingStudy/Meetings/blob/master/papers/EMGaussianMix.pdf)
 * [HISAT-genotype’s typing](http://ccb.jhu.edu/hisat-genotype/index.php/Alg:Typing)
 * [HISAT-genotype’s assembly](http://ccb.jhu.edu/hisat-genotype/index.php/Alg:Assembly)
-* [HISAT-genotype’s visualization](ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat-genotype/data/hla/NA12892/assembly_graph.html) Chrome Browser에서만 제대로 열립니다.
+* [HISAT-genotype’s visualization](ftp://ftp.ccb.jhu.edu/pub/infphilo/hisat-genotype/data/hla/NA12892/assembly_graph.html) (Chrome Browser에서만 제대로 열립니다.)
 
 3. DNA fingerprinting, 그리고 HISAT-genotype을 실제로 돌려보기
 * 시간: 한국시간으로 8월 15일 화요일 밤 9시, 그리고 미국동부시간 8월 15일 화요일 오후 1시
