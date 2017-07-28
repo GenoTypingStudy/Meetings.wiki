@@ -17,6 +17,7 @@
 
 3. DNA fingerprinting, 그리고 HISAT-genotype을 실제로 돌려보기
 * 시간: 한국시간으로 8월 15일 화요일 밤 9시, 그리고 미국동부시간 8월 15일 화요일 오후 1시
+* DNA fingerprinting 관련 흥미로운 기사 - http://www.huffingtonpost.com/diane-dimond/searching-the-family-dna-_b_845340.html
 
 ## HISAT2 공부 자료
 * http://ccb.jhu.edu/hisat-genotype/index.php/Main_Page
