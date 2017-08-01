@@ -7,6 +7,7 @@
 * [Bowtie paper](https://github.com/GenoTypingStudy/Meetings/blob/master/papers/Bowtie.pdf)
 * [HISAT2’s graph representation & index](http://ccb.jhu.edu/hisat-genotype/index.php/Alg:GraphIndex)
 * [HISAT2's graph alignment](http://ccb.jhu.edu/hisat-genotype/index.php/Alg:GraphAlignment)
+* [HISAT2 seminar1](https://github.com/GenoTypingStudy/Meetings/blob/master/papers/HISAT-genotype_Seminar1.pdf)
 
 2. HLA typing, assembly, visualization
 * 시간: 한국시간으로 8월 8일 화요일 밤 9시, 그리고 미국동부시간 8월 8일 화요일 오후 1시
